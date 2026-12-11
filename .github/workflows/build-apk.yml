@@ -37,7 +37,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extrair projeto
-        run: unzip -o MeuBolso-arquivos-para-github.zip -d .
+        run: unzip -o MeuBolso-Android-Projeto.zip -d .
 
       - name: Compilar APK
         run: gradle --no-daemon assembleDebug
